@@ -1,7 +1,6 @@
   
   # Blood Cell Type Image Classification using Transfer Learning (MobilenetV2)
-
-
+  
 <a href="#"><img alt="Python" src="https://img.shields.io/badge/Python-11557c.svg?logo=python&logoColor=white"></a>
 <a href="#"><img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-0080bf.svg?logo=matplotlib&logoColor=white">
 <a href="#"><img alt="NumPy" src="https://img.shields.io/badge/Numpy-00acdf.svg?logo=numpy&logoColor=white"></a>
@@ -12,7 +11,7 @@
 Blood Cell Type Prediction
 <br />
 <!-- by **[Pratik Sahu](https://www.linkedin.com/in/abcd123/)** -->
-Apr 2023
+Apr 2025
 
 ## Project Description
 This project aims to classify blood cell types using deep learning and transfer learning techniques. The MobileNetV2 architecture is employed as a pre-trained model for feature extraction, and a custom classification model is built on top of it.
