@@ -1,5 +1,5 @@
   
-  # Blood Cell Type Image Classification using Transfer Learning (MobilenetV2)
+  # Advance blood cell Classification using Transfer Learning (MobilenetV2)
   
 <a href="#"><img alt="Python" src="https://img.shields.io/badge/Python-11557c.svg?logo=python&logoColor=white"></a>
 <a href="#"><img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-0080bf.svg?logo=matplotlib&logoColor=white">
